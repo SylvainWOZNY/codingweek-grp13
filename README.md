@@ -1,23 +1,88 @@
 # MOCIng Birds — coding week
 
-## Présentation
+Dans ce projet de cours, nous avons développé le jeu MOCIng Birds en une semaine. C’est un travail de groupe. Le jeu a été développé sous Linux, avec une version terminal, une version web et des tests.
 
-Projet de groupe de la coding week. Le dépôt GitLab `projets/2526/codingweek/grp13` est décrit comme le jeu MOCIng Birds. Le README d'origine indique un développement sous Linux, une version terminal, une version web et des tests. Langages observés : Python, JavaScript, HTML, CSS. Branches observées : `main` et `develop`. La branche par défaut est `main`. Contributeurs étudiants observés : Sylvain WOZNY, Julien Martinello, Raphael Estivals, Thomas Capelo Do Novo.
+## Langages utilisés
 
-## Image
+- Python
 
-Aucune image n'est ajoutée. La colonne Images du suivi est vide.
+- JavaScript
+
+- HTML
+
+- CSS
+
+## Images
+
+Diagrammes UML du projet :
+
+![UML jour 1](docs/UML_DAY_1.png)
+
+![UML jour 2](docs/UML_DAY_2.png)
+
+![UML jour 3](docs/UML_DAY_3.png)
+
+![UML jour 4](docs/UML_DAY_4.png)
+
+![UML jour 5](docs/UML_DAY_5.png)
+
+Animations de l’interface web :
+
+![Menu](docs/menu_duck.gif)
+
+![Holy one](docs/Holy_one.gif)
+
+Sprites du jeu, parmi ceux du dépôt :
+
+![Canard](docs/sprites/Sprite-Duck.png)
+
+![Poussin](docs/sprites/Sprite-Chick.png)
+
+![Cochon](docs/sprites/Sprite-Pig.png)
+
+![Vache](docs/sprites/Sprite-cow.png)
+
+![Grenouille](docs/sprites/Sprite-Frog.png)
+
+![Tour](docs/sprites/Sprite-Tower.png)
+
+![Trésor](docs/sprites/Sprite-Treasure.png)
+
+Les autres sprites de base sont dans `docs/sprites/`.
+
+## Membres
+
+- Thomas Capelo Do Novo
+
+- Raphael Estivals
+
+- Julien Martinello
+
+- Sylvain WOZNY
+
+Ce n’est pas un travail solo.
 
 ## Rôle
 
-Projet de groupe. Ce n'est pas un travail solo. Coauteurs : Julien Martinello, Raphael Estivals, Thomas Capelo Do Novo. Rôle indiqué par Sylvain WOZNY : implémentation de fonctionnalités backend, game design, création de sprites. Le suivi marque ce projet comme non vibecodé.
+J’ai implémenté des fonctionnalités backend, participé au game design et créé des sprites.
 
-## Lancement
+Ce projet n’est pas vibecodé.
 
-Le lancement n'est pas renseigné. La colonne Lancement du suivi est vide. Les commandes éventuellement présentes dans le dépôt d'origine n'ont pas été reprises ni vérifiées.
+## Pour lancer
+
+[TOVERIFY]
+
+Le README d’origine indique un environnement virtuel Python, puis l’installation des dépendances et le lancement. Les commandes ci-dessous reprennent ce texte, y compris le chemin d’activation tel qu’il est écrit.
+
+```bash
+python3 -m venv <NOM_DE_VOTRE_ENV>
+source <NOM_DE_VOTRE_ENV>/vin/activate
+pip install -r requirements.txt
+python3 App/main.py <VARIABLE>
+```
+
+`<VARIABLE>` vaut `terminal`, `web` ou `test`. La version web est indiquée à l’adresse `http://127.0.0.1:5000/`.
 
 ## Limites
 
-Le dépôt GitLab contient déjà un dossier `docs/`. Le sujet PDF de la coding week n'a pas été copié.
-
-Ce dépôt GitHub est privé. Il contient seulement ce README. Le code du projet n'a pas été copié. Le passage en public n'est pas autorisé.
+Le README d’origine ne garantit le fonctionnement que sous Linux. Les commandes de lancement restent à vérifier.
