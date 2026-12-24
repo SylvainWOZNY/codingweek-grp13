@@ -1,3 +1,5 @@
+[En Construction] [English Version in Construction : README_ENGLISH.md]
+
 # MOCIng Birds — coding week
 
 Dans ce projet de cours, nous avons développé le jeu MOCIng Birds en une semaine. C’est un travail de groupe. Le jeu a une version terminal, une version web et des tests. Il a été développé sous Linux.
