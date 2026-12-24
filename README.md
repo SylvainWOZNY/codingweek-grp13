@@ -1,63 +1,39 @@
 # MOCIng Birds — coding week
 
-Dans ce projet de cours, nous avons développé le jeu MOCIng Birds en une semaine. C’est un travail de groupe. Le jeu a été développé sous Linux, avec une version terminal, une version web et des tests.
+Dans ce projet de cours, nous avons développé le jeu MOCIng Birds en une semaine. C’est un travail de groupe. Le jeu a une version terminal, une version web et des tests. Il a été développé sous Linux.
 
 ## Langages utilisés
 
 - Python
-
 - JavaScript
-
 - HTML
-
 - CSS
 
 ## Images
 
-Diagrammes UML du projet :
+![Diagramme de classes du jour 5](docs/UML_DAY_5.png)
 
-![UML jour 1](docs/UML_DAY_1.png)
+Ce diagramme de classes, le plus récent de la série, montre le moteur, la grille, les tuiles, les entités, les ennemis, les tours, les projectiles et les murs.
 
-![UML jour 2](docs/UML_DAY_2.png)
+![Canard du menu](docs/menu_duck.gif)
 
-![UML jour 3](docs/UML_DAY_3.png)
+Cette animation montre le canard mascotte du menu, avec un casque et un micro.
 
-![UML jour 4](docs/UML_DAY_4.png)
+![Sprite du canard](docs/sprites/Sprite-Duck.png)
 
-![UML jour 5](docs/UML_DAY_5.png)
+Ce sprite montre un petit canard jaune, vu de côté.
 
-Animations de l’interface web :
+![Sprite de la tour](docs/sprites/Sprite-Tower.png)
 
-![Menu](docs/menu_duck.gif)
+Ce sprite montre une tour grise du jeu.
 
-![Holy one](docs/Holy_one.gif)
-
-Sprites du jeu, parmi ceux du dépôt :
-
-![Canard](docs/sprites/Sprite-Duck.png)
-
-![Poussin](docs/sprites/Sprite-Chick.png)
-
-![Cochon](docs/sprites/Sprite-Pig.png)
-
-![Vache](docs/sprites/Sprite-cow.png)
-
-![Grenouille](docs/sprites/Sprite-Frog.png)
-
-![Tour](docs/sprites/Sprite-Tower.png)
-
-![Trésor](docs/sprites/Sprite-Treasure.png)
-
-Les autres sprites de base sont dans `docs/sprites/`.
+Les autres sprites du jeu sont dans `docs/sprites/`.
 
 ## Membres
 
 - Thomas Capelo Do Novo
-
 - Raphael Estivals
-
 - Julien Martinello
-
 - Sylvain WOZNY
 
 Ce n’est pas un travail solo.
@@ -72,7 +48,7 @@ Ce projet n’est pas vibecodé.
 
 [TOVERIFY]
 
-Le README d’origine indique un environnement virtuel Python, puis l’installation des dépendances et le lancement. Les commandes ci-dessous reprennent ce texte, y compris le chemin d’activation tel qu’il est écrit.
+Le projet indique un environnement virtuel Python, puis l’installation des dépendances et le lancement. Le chemin d’activation est repris tel qu’il est écrit.
 
 ```bash
 python3 -m venv <NOM_DE_VOTRE_ENV>
@@ -83,6 +59,6 @@ python3 App/main.py <VARIABLE>
 
 `<VARIABLE>` vaut `terminal`, `web` ou `test`. La version web est indiquée à l’adresse `http://127.0.0.1:5000/`.
 
-## Limites
+## Mise en avant
 
-Le README d’origine ne garantit le fonctionnement que sous Linux. Les commandes de lancement restent à vérifier.
+MOCIng Birds montre un jeu livré en une semaine, avec moteur, interface web, sprites et tests.
